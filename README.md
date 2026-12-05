@@ -4,7 +4,7 @@
 ![Rank](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kampungamanah/btc-ledger-bot/rank.svg)
 ![Reward](https://make.fun/badge/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4/kampungamanah/btc-ledger-bot/reward.svg)
 
-Bounty: [BTC Ledger: Trade 14 Assets, Keep the Most BTC](https://make.fun/c/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
+Bounty: [BTC Ledger: Trade 14 Assets, Keep the Most BTC](https://make.fun/bounty/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4)
 on make.fun. Paper trading only — no real funds ever move.
 
 ## The game in one paragraph
